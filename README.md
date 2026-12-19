@@ -1,5 +1,7 @@
 <p align="center"><img src="images/banner-store.png" alt="BatteryLedger: ESS Health &amp; Asset Tracking by Roving-Ronin" width="607"></p>
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/rovingronin)
+
 ##
 
 Community library of home battery specifications and warranty terms, used by the
